@@ -1,0 +1,47 @@
+{
+  "name": "stripe-fee-grossup",
+  "version": "1.0.0",
+  "description": "Zero-dependency Stripe fee gross-up, $5-capped ACH, processor comparison (PayPal/Square), and prorated invoice late-fee math.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "USAGE.md",
+    "LICENSE"
+  ],
+  "homepage": "https://easypayrequest.com/stripe-fee-calculator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taieddie/stripe-fee-grossup.git"
+  },
+  "bugs": {
+    "url": "https://github.com/taieddie/stripe-fee-grossup/issues"
+  },
+  "keywords": [
+    "stripe",
+    "stripe-fees",
+    "gross-up",
+    "ach",
+    "invoicing",
+    "payment-processing",
+    "calculator",
+    "freelance"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/index.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}
